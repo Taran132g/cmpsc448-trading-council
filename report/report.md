@@ -2,9 +2,9 @@
 
 CMPSC 448 Final Project, Fall 2026
 
-**Team leader:** TODO. **Members:** TODO
+**Team leader:** Taranveer Singh (individual project)
 
-Code: TODO (repo link)
+Code: https://github.com/Taran132g/cmpsc448-trading-council
 
 ## 1. Problem and why multi-agent
 

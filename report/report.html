@@ -11,8 +11,8 @@ code { font-family: Consolas, monospace; font-size: 0.92em; }
 hr { border: 0; border-top: 1px solid #bbb; margin: 1.2em 0; }
 </style></head><body><h1>Trading Council: Does a Team of LLM Agents Trade Better Than One?</h1>
 <p>CMPSC 448 Final Project, Fall 2026</p>
-<p><strong>Team leader:</strong> TODO. <strong>Members:</strong> TODO</p>
-<p>Code: TODO (repo link)</p>
+<p><strong>Team leader:</strong> Taranveer Singh (individual project)</p>
+<p>Code: https://github.com/Taran132g/cmpsc448-trading-council</p>
 <h2>1. Problem and why multi-agent</h2>
 <p>Every Friday a trader has to decide what to do with each position for the next week: go long, go short, or stay out, and how big. In a real trading firm this isn't one person's job. Usually there are analysts who each watch a different kind of signal (trend, short term stretch, macro), people whose job is to argue the bull and bear sides, a portfolio manager who makes the call, and a risk manager who can cut the size or block the trade. The question for this project is whether copying that structure with LLM agents actually helps, or whether one LLM that sees all the same data does just as well.</p>
 <p><strong>The task.</strong> For 6 liquid assets (US large cap, tech and small cap equity index funds, long Treasury bonds, gold and bitcoin), at each Friday close the system outputs a position in [-1, 1] for the next week. The ground truth is the actual return from that Friday's close to the next Friday's close, so everything can be scored automatically and there's no human labeling.</p>

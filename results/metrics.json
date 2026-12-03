@@ -1,0 +1,388 @@
+{
+ "table": [
+  {
+   "system": "Buy and hold",
+   "total_return": 0.02695135516272895,
+   "ann_vol": 0.15402225660352814,
+   "sharpe": 0.20656986131164357,
+   "max_dd": -0.14480009882641043,
+   "hit_rate": 0.533816425120773,
+   "n_calls": 414,
+   "coverage": 1.0,
+   "avg_abs_pos": 1.0,
+   "p_hit": 0.09222451255035316
+  },
+  {
+   "system": "12-week momentum rule",
+   "total_return": 0.04720914492810224,
+   "ann_vol": 0.13973245926860894,
+   "sharpe": 0.3175250262920626,
+   "max_dd": -0.19237961963908068,
+   "hit_rate": 0.533816425120773,
+   "n_calls": 414,
+   "coverage": 1.0,
+   "avg_abs_pos": 1.0,
+   "p_hit": 0.09222451255035316
+  },
+  {
+   "system": "SMA50/200 trend rule",
+   "total_return": 0.04672586524283662,
+   "ann_vol": 0.12351020923048535,
+   "sharpe": 0.3403879115084941,
+   "max_dd": -0.11875323915395863,
+   "hit_rate": 0.5410628019323671,
+   "n_calls": 414,
+   "coverage": 1.0,
+   "avg_abs_pos": 1.0,
+   "p_hit": 0.05235949178378973
+  },
+  {
+   "system": "Single agent",
+   "total_return": 0.05669122247614422,
+   "ann_vol": 0.04889009833787294,
+   "sharpe": 0.8743561804332776,
+   "max_dd": -0.02946383262185004,
+   "hit_rate": 0.5551181102362205,
+   "n_calls": 254,
+   "coverage": 0.6135265700483091,
+   "avg_abs_pos": 0.39408212560386474,
+   "p_hit": 0.04502140158700476
+  },
+  {
+   "system": "Single agent (direction only)",
+   "total_return": 0.09803401049054461,
+   "ann_vol": 0.07691471638577496,
+   "sharpe": 0.9546505431501624,
+   "max_dd": -0.04723698283524913,
+   "hit_rate": 0.5551181102362205,
+   "n_calls": 254,
+   "coverage": 0.6135265700483091,
+   "avg_abs_pos": 0.6135265700483091,
+   "p_hit": 0.04502140158700476
+  },
+  {
+   "system": "Single agent x5 self-consistency",
+   "total_return": 0.04373749413954786,
+   "ann_vol": 0.052379014826615986,
+   "sharpe": 0.6418503486012814,
+   "max_dd": -0.03493577710744877,
+   "hit_rate": 0.5485074626865671,
+   "n_calls": 268,
+   "coverage": 0.6473429951690821,
+   "avg_abs_pos": 0.4130676328502415,
+   "p_hit": 0.06328724174687524
+  },
+  {
+   "system": "Single agent x5 SC (direction only)",
+   "total_return": 0.06543715301961783,
+   "ann_vol": 0.084867903071734,
+   "sharpe": 0.6048174126754097,
+   "max_dd": -0.065591671626687,
+   "hit_rate": 0.5485074626865671,
+   "n_calls": 268,
+   "coverage": 0.6473429951690821,
+   "avg_abs_pos": 0.6473429951690821,
+   "p_hit": 0.06328724174687524
+  },
+  {
+   "system": "Full council",
+   "total_return": 0.012113393664852978,
+   "ann_vol": 0.05398467894854973,
+   "sharpe": 0.19467840695900315,
+   "max_dd": -0.05026463361145905,
+   "hit_rate": 0.5587188612099644,
+   "n_calls": 281,
+   "coverage": 0.678743961352657,
+   "avg_abs_pos": 0.4592995169082125,
+   "p_hit": 0.028036885543919445
+  },
+  {
+   "system": "Council, no risk manager (direction only)",
+   "total_return": -0.0023128977826244457,
+   "ann_vol": 0.08604527289621722,
+   "sharpe": 0.02224745622407335,
+   "max_dd": -0.08489068315694948,
+   "hit_rate": 0.5587188612099644,
+   "n_calls": 281,
+   "coverage": 0.678743961352657,
+   "avg_abs_pos": 0.678743961352657,
+   "p_hit": 0.028036885543919445
+  },
+  {
+   "system": "Council, no debate (direction only)",
+   "total_return": 0.011388412448456675,
+   "ann_vol": 0.08532972113511147,
+   "sharpe": 0.1422416726402514,
+   "max_dd": -0.0891928400295009,
+   "hit_rate": 0.5457875457875457,
+   "n_calls": 273,
+   "coverage": 0.6594202898550725,
+   "avg_abs_pos": 0.6594202898550725,
+   "p_hit": 0.07310664890314812
+  },
+  {
+   "system": "Council, adaptive debate (direction only)",
+   "total_return": -0.0023128977826244457,
+   "ann_vol": 0.08604527289621722,
+   "sharpe": 0.02224745622407335,
+   "max_dd": -0.08489068315694948,
+   "hit_rate": 0.5587188612099644,
+   "n_calls": 281,
+   "coverage": 0.678743961352657,
+   "avg_abs_pos": 0.678743961352657,
+   "p_hit": 0.028036885543919445
+  },
+  {
+   "system": "Analyst vote only (no PM, no debate)",
+   "total_return": -0.023915436886184693,
+   "ann_vol": 0.11539057883801003,
+   "sharpe": -0.10134861351078525,
+   "max_dd": -0.12983070384055806,
+   "hit_rate": 0.5217391304347826,
+   "n_calls": 414,
+   "coverage": 1.0,
+   "avg_abs_pos": 1.0,
+   "p_hit": 0.2017313312104929
+  },
+  {
+   "system": "Trend analyst alone",
+   "total_return": 0.1328775566730942,
+   "ann_vol": 0.10615760960730883,
+   "sharpe": 0.9390326883071111,
+   "max_dd": -0.05681130451691907,
+   "hit_rate": 0.538647342995169,
+   "n_calls": 414,
+   "coverage": 1.0,
+   "avg_abs_pos": 1.0,
+   "p_hit": 0.06375784680825539
+  },
+  {
+   "system": "Mean-reversion analyst alone",
+   "total_return": -0.07485054660152579,
+   "ann_vol": 0.12731297625951415,
+   "sharpe": -0.39770231074140583,
+   "max_dd": -0.1838062932450616,
+   "hit_rate": 0.47699757869249393,
+   "n_calls": 413,
+   "coverage": 0.9975845410628019,
+   "avg_abs_pos": 0.9975845410628019,
+   "p_hit": 0.8374739008061352
+  },
+  {
+   "system": "Macro analyst alone",
+   "total_return": -0.036770280642379305,
+   "ann_vol": 0.12615399246865194,
+   "sharpe": -0.1617320983426497,
+   "max_dd": -0.1353642353561485,
+   "hit_rate": 0.5362318840579711,
+   "n_calls": 414,
+   "coverage": 1.0,
+   "avg_abs_pos": 1.0,
+   "p_hit": 0.07699656123771291
+  },
+  {
+   "system": "Council + track-record PM",
+   "total_return": 0.028279203734973724,
+   "ann_vol": 0.05203302060111171,
+   "sharpe": 0.42963670440429264,
+   "max_dd": -0.03426790219218789,
+   "hit_rate": 0.5604026845637584,
+   "n_calls": 298,
+   "coverage": 0.7198067632850241,
+   "avg_abs_pos": 0.4603381642512077,
+   "p_hit": 0.021215587752026373
+  },
+  {
+   "system": "Council + track-record PM (direction only)",
+   "total_return": 0.013062901419628403,
+   "ann_vol": 0.08889651441841444,
+   "sharpe": 0.15422893518536368,
+   "max_dd": -0.07561582761583341,
+   "hit_rate": 0.5604026845637584,
+   "n_calls": 298,
+   "coverage": 0.7198067632850241,
+   "avg_abs_pos": 0.7198067632850241,
+   "p_hit": 0.021215587752026373
+  }
+ ],
+ "significance": [
+  {
+   "comparison": "Council + track-record PM vs Full council",
+   "sharpe_diff": 0.23495829744528948,
+   "ci_lo": -0.20555212349316632,
+   "ci_hi": 0.7738788906326675
+  },
+  {
+   "comparison": "Council + track-record PM vs Single agent",
+   "sharpe_diff": -0.44471947602898493,
+   "ci_lo": -1.9780241998231902,
+   "ci_hi": 1.139174622443135
+  },
+  {
+   "comparison": "Full council vs Single agent",
+   "sharpe_diff": -0.6796777734742744,
+   "ci_lo": -2.1899594158783025,
+   "ci_hi": 0.8185733997876572
+  },
+  {
+   "comparison": "Full council vs Single agent x5 self-consistency",
+   "sharpe_diff": -0.44717194164227825,
+   "ci_lo": -1.9288358626990754,
+   "ci_hi": 1.03363793880406
+  },
+  {
+   "comparison": "Full council vs Buy and hold",
+   "sharpe_diff": -0.011891454352640413,
+   "ci_lo": -2.1657748368754914,
+   "ci_hi": 1.9656118799900182
+  },
+  {
+   "comparison": "Full council vs 12-week momentum rule",
+   "sharpe_diff": -0.12284661933305943,
+   "ci_lo": -1.9366940591205908,
+   "ci_hi": 1.7452567127457783
+  },
+  {
+   "comparison": "Council, no risk manager (direction only) vs Single agent x5 SC (direction only)",
+   "sharpe_diff": -0.5825699564513364,
+   "ci_lo": -2.204857613200177,
+   "ci_hi": 1.0439152513858325
+  },
+  {
+   "comparison": "Council, no risk manager (direction only) vs Council, no debate (direction only)",
+   "sharpe_diff": -0.11999421641617805,
+   "ci_lo": -0.7701006973521078,
+   "ci_hi": 0.4586939007473038
+  },
+  {
+   "comparison": "Council, no risk manager (direction only) vs Analyst vote only (no PM, no debate)",
+   "sharpe_diff": 0.1235960697348586,
+   "ci_lo": -1.3442618215865507,
+   "ci_hi": 1.7114469267166472
+  }
+ ],
+ "per_asset": {
+  "Full council": {
+   "SPY": 0.5961538461538461,
+   "QQQ": 0.58,
+   "IWM": 0.5609756097560976,
+   "TLT": 0.4883720930232558,
+   "GLD": 0.6607142857142857,
+   "BTC-USD": 0.41025641025641024
+  },
+  "Council + track-record PM": {
+   "SPY": 0.6071428571428571,
+   "QQQ": 0.6078431372549019,
+   "IWM": 0.5777777777777777,
+   "TLT": 0.46938775510204084,
+   "GLD": 0.6333333333333333,
+   "BTC-USD": 0.40540540540540543
+  },
+  "Single agent": {
+   "SPY": 0.5882352941176471,
+   "QQQ": 0.5869565217391305,
+   "IWM": 0.5869565217391305,
+   "TLT": 0.4,
+   "GLD": 0.675,
+   "BTC-USD": 0.45161290322580644
+  }
+ },
+ "collaboration": {
+  "n": 414,
+  "analyst_disagreement_rate": 0.8381642512077294,
+  "consensus_rate": 0.13285024154589373,
+  "pm_hit_when_disagree": [
+   0.5373831775700935,
+   214
+  ],
+  "vote_hit_when_disagree": [
+   0.5014409221902018,
+   347
+  ],
+  "pm_hit_when_agree": [
+   0.6268656716417911,
+   67
+  ],
+  "debate_changed_rate": 0.13526570048309178,
+  "debate_changed_n": 56,
+  "after_debate_hit_on_changed": [
+   0.5625,
+   32
+  ],
+  "before_debate_hit_on_changed": [
+   0.4166666666666667,
+   24
+  ],
+  "pm_flat_rate": 0.321256038647343,
+  "pm_nodebate_flat_rate": 0.34057971014492755,
+  "pm_long_rate": 0.48792270531400966,
+  "pm_short_rate": 0.19082125603864733,
+  "veto_rate": 0.00966183574879227,
+  "vetoed_n": 0,
+  "vetoed_would_have_hit": [
+   NaN,
+   0
+  ],
+  "pm_follows_vote_rate": 0.6521739130434783,
+  "mean_bull_strength": 0.5301449275362319,
+  "mean_bear_strength": 0.5304830917874396,
+  "corr_size_absret": -0.16383160750760764
+ },
+ "cost": {
+  "Full council": {
+   "calls": 7,
+   "in_tokens": 4817.260869565217,
+   "out_tokens": 765.3067632850242,
+   "usd": 0.008643794685990337
+  },
+  "Single agent": {
+   "calls": 1,
+   "in_tokens": 1188.2777777777778,
+   "out_tokens": 124.7536231884058,
+   "usd": 0.001814596618357488
+  },
+  "Single agent x5 self-consistency": {
+   "calls": 5,
+   "in_tokens": 6032.944444444444,
+   "out_tokens": 626.6980676328502,
+   "usd": 0.009174074879227053
+  }
+ },
+ "adaptive_calls": 5.734299516908212,
+ "probe": {
+  "anon": {
+   "system": "anon",
+   "total_return": -0.04861707908600532,
+   "ann_vol": 0.06707166484598624,
+   "sharpe": -1.575741570223221,
+   "max_dd": -0.04807138005091571,
+   "hit_rate": 0.4,
+   "n_calls": 40,
+   "coverage": 0.2777777777777778,
+   "avg_abs_pos": 0.2777777777777778
+  },
+  "named": {
+   "system": "named",
+   "total_return": -0.016715923966266755,
+   "ann_vol": 0.04366055455160219,
+   "sharpe": -0.815363855162565,
+   "max_dd": -0.029134354893053938,
+   "hit_rate": 0.4473684210526316,
+   "n_calls": 38,
+   "coverage": 0.2638888888888889,
+   "avg_abs_pos": 0.2638888888888889
+  }
+ },
+ "calls": {
+  "Full council": 7,
+  "Council, no risk manager (direction only)": 6,
+  "Council, no debate (direction only)": 4,
+  "Analyst vote only (no PM, no debate)": 3,
+  "Trend analyst alone": 1,
+  "Mean-reversion analyst alone": 1,
+  "Macro analyst alone": 1,
+  "Council + track-record PM": 7,
+  "Single agent": 1,
+  "Single agent (direction only)": 1
+ }
+}

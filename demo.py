@@ -39,6 +39,40 @@ def show(step: str, out: dict) -> None:
         print(_wrap(out["reason"]))
 
 
+def _lean(signal: float) -> str:
+    if abs(signal) < 0.2:
+        return "was roughly neutral"
+    return f"leaned {'long' if signal > 0 else 'short'}"
+
+
+def summary(ticker: str, case: dict, out: dict, pos: float, single: dict) -> str:
+    """Plain-English recap of the deliberation, built from the agents' outputs (no extra LLM call)."""
+    a, pm, risk, f = out["analysts"], out["pm"], out["risk"], case["features"]
+    names = {"trend": "trend", "reversion": "mean-reversion", "macro": "macro"}
+    views = "; ".join(f"the {names[r]} analyst {_lean(x['signal'])} ({x['signal']:+.2f}, confidence {x['confidence']:.2f})"
+                      for r, x in a.items())
+    side = "long" if pos > 0 else "short" if pos < 0 else "flat"
+    text = (f"Summary: for the week after {case['date']}, the council's answer for {ticker} is "
+            f"{side.upper()}" + (f" at {abs(pos):.0%} of a full position. " if pos else ". ")
+            + f"Breaking it down: {views}. The bull case rated itself {out['debate']['bull']['strength']:.2f} and the "
+            f"bear case {out['debate']['bear']['strength']:.2f}, so the portfolio manager called "
+            f"{pm['action'].upper()} with {pm['conviction']:.2f} conviction. ")
+    if risk["veto"]:
+        text += "The risk manager vetoed the trade, so the council stays out. "
+    elif pm["action"] != "flat":
+        text += (f"The risk manager kept the direction but set the size to {risk['size']:.2f}, given volatility at the "
+                 f"{f['vol20_pctile_1y']:.0f}th percentile of the last year and a {f['drawdown_52w']:.1%} distance from "
+                 "the 52-week high. ")
+    s_side = single["action"]
+    agree = (s_side == pm["action"])
+    text += (f"The single-agent baseline {'agrees' if agree else 'disagrees'}: it would go {s_side.upper()}"
+             + (f" at size {single['size']:.2f}." if s_side != "flat" else "."))
+    if pos < 0:
+        text += (" Keep in mind that in the backtest the council's short calls were its weak spot (about 49% right, "
+                 "losing money on average), while its long calls were right about 58% of the time.")
+    return textwrap.fill(text, 92)
+
+
 def live_prices() -> pd.DataFrame:
     """Fresh download into a separate file so the experiment's frozen prices.csv is never touched."""
     import yfinance as yf
@@ -86,6 +120,7 @@ def main() -> None:
     if with_label:
         r = case["fwd_ret"]
         print(f"What happened next week: {r * 100:+.2f}%  ->  council P&L {pos * r * 100:+.2f}%")
+    print("\n" + summary(args.ticker, case, out, pos, single))
 
 
 if __name__ == "__main__":

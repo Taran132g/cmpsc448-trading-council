@@ -3,3 +3,5 @@ cache/
 __pycache__/
 *.log
 data/prices_live.csv
+.vscode/
+DEMO.md

@@ -2,7 +2,7 @@
 
 CMPSC 448 Final Project, Fall 2026
 
-**Team leader:** Taranveer Singh (individual project)
+**Team leader:** Taranveer Singh. **Members:** Taranveer Singh, Spencer Lebiedzinski
 
 Code: https://github.com/Taran132g/cmpsc448-trading-council
 
